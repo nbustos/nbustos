@@ -6,46 +6,72 @@ tags: [about, Jekyll, theme, moon]
 date: 2020-4-9
 comments: false
 ---
-    
+<div class="about-page">
+  <p class="about-intro">I work at the intersection of clinical research, neuroimaging, and data infrastructure, turning complex datasets into clear, reproducible insights.</p>
 
-# Currently:
+  <section class="about-current" aria-labelledby="current-role">
+    <span class="about-eyebrow">Current position</span>
+    <h2 id="current-role">Data Analyst</h2>
+    <p class="about-organization">Columbia University</p>
+    <p>I build and maintain analysis workflows, support multimodal research, and help teams work confidently with harmonized data across collaborators and platforms.</p>
+    <ul class="about-focus">
+      <li>Clinical and cognitive neuroimaging</li>
+      <li>Reproducible analysis pipelines</li>
+      <li>Multisite data management and harmonization</li>
+    </ul>
+  </section>
 
-* Data Analyst @ Brain, Cognition & Development Lab <br/>
-      -cognitive and clinical neuroimaging utilizing graph theoretical analyses <br/>
-      -building & maintaining multimodal analyses pipelines across platforms <br/>
-      -handle data management & harmonization for international collaborations (ENIGMA-FITBIR-ADNI) <br/>
-       
-      
+  <div class="about-details">
+    <section class="about-card" aria-labelledby="education">
+      <span class="about-eyebrow">Education</span>
+      <h2 id="education">B.S. Biological Sciences</h2>
+      <p>Baylor University · 2017</p>
+    </section>
 
-# Education
+    <section class="about-card about-experience" aria-labelledby="experience">
+      <span class="about-eyebrow">Selected experience</span>
+      <h2 id="experience">Research &amp; data science</h2>
+      <ul>
+        <li>
+          <strong>Data Analyst</strong>
+          <span>Brain, Cognition &amp; Development Lab</span>
+          <span>Graph-theoretical analyses and international research collaborations</span>
+        </li>
+        <li>
+          <strong>Research Assistant</strong>
+          <span>University of Texas at Austin · <a href="https://www.lewpealab.org/">Computational Memory Lab</a></span>
+        </li>
+        <li>
+          <strong>Intramural Research Fellow</strong>
+          <span>National Institutes of Health · <a href="https://www.niaaa.nih.gov/clinical-neuroimaging-research-core">Clinical Neuroimaging Research Core</a></span>
+        </li>
+      </ul>
+    </section>
+  </div>
 
-* B.S. Biological Sciences          <br/>
-    - Baylor 2017  
-    
-         
-<br/>
- 
-# Experience
+  <section class="about-affiliations" aria-labelledby="affiliations">
+    <span class="about-eyebrow">Institutions &amp; collaborations</span>
+    <h2 id="affiliations">Where I've studied and worked</h2>
+    <div class="about-logo-grid">
+      <a href="https://www.columbia.edu/" aria-label="Columbia University">
+        <img src="{{ site.url }}/assets/img/columbia-university.svg" alt="Columbia University">
+      </a>
+      <div class="about-logo-item">
+        <img src="{{ site.url }}/assets/img/BCDL_logo.jpg" alt="Brain, Cognition and Development Lab">
+      </div>
+      <a href="https://www.baylor.edu/" aria-label="Baylor University">
+        <img src="{{ site.url }}/assets/img/logo-baylor.jpg" alt="Baylor University">
+      </a>
+      <a href="https://liberalarts.utexas.edu/psychology/" aria-label="University of Texas at Austin Department of Psychology">
+        <img src="{{ site.url }}/assets/img/utPsychology.png" alt="University of Texas at Austin Department of Psychology">
+      </a>
+      <a href="https://www.nih.gov/" aria-label="National Institutes of Health">
+        <img src="{{ site.url }}/assets/img/nihlogo.jpg" alt="National Institutes of Health">
+      </a>
+    </div>
+  </section>
 
-* **Research Assistant** <br/>
-         University of Texas-Austin <br/>
-         [Computational Memory Lab](https://www.lewpealab.org/)
-    
-* **Intramural Research Fellow** <br/>
-        National Institutes of Health <br/>
-        [Clinical Neuroimaging Reseach Core](https://www.niaaa.nih.gov/clinical-neuroimaging-research-core)
-
-
-<br/>
-
-{% capture images %}
-	https://d92mrp7hetgfk.cloudfront.net/images/sites/misc/bayloru-1/standard.png?1548464087
-    
- https://liberalarts.utexas.edu/_internal/images/logo-formal/departments/Psychology.png
-    <br/>
-  https://www.nih.gov/sites/all/themes/nih/images/nih-logo-color.png
-{% endcapture %}
-{% include gallery images=images caption=" " cols=2 %}
-
-
-<a href="https://docs.google.com/document/d/e/2PACX-1vQxkXB8RYdfbmC4PgWSjZ5xLrxcOVZX3iNfXMiKnSuS8vXmG_xud2C21m0wnnl43ftwwnfmz5TaUM8T/pub"><b>Here</b></a> is my CV.
+  <p class="about-cv">
+    <a class="btn zoombtn" href="https://docs.google.com/document/d/e/2PACX-1vQxkXB8RYdfbmC4PgWSjZ5xLrxcOVZX3iNfXMiKnSuS8vXmG_xud2C21m0wnnl43ftwwnfmz5TaUM8T/pub">View my CV</a>
+  </p>
+</div>
