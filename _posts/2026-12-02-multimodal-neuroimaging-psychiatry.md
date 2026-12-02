@@ -48,11 +48,23 @@ PSS and PHQ-9 scores both showed inverse associations with FA in the inferior lo
 
 These findings suggest that maternal stress and depression may be related to the integrity of long-range white matter pathways linking posterior sensory regions with frontal, parietal, and limbic systems. Lower integrity of the inferior fronto-occipital fasciculus and cingulum was associated with greater attentional problems in offspring. Planned mediation models will test whether white matter microstructure helps explain the relationship between maternal and child mental health.
 
+### OCS: Pediatric Obsessive-Compulsive Symptoms
+
+OCS is investigating the structure and function of overlapping task-control circuits across pediatric obsessive-compulsive symptoms and OCD. The project combines clinical interviews, self-report and behavioral measures, functional and structural MRI, and longitudinal assessment in children with a range of symptom severity. Children with OCD may also be rescanned after evidence-based cognitive behavioral therapy to examine which circuit changes accompany symptom improvement.
+
+Novel neuromelanin-sensitive MRI sequences add a complementary view of catecholaminergic systems. These sequences provide an in-vivo marker of neuromelanin-containing dopamine and noradrenaline (norepinephrine, the brain's adrenaline-related signaling counterpart) nuclei, helping the team investigate how subcortical catecholamine systems interact with fronto-striatal and salience networks implicated in obsessive-compulsive and related disorders.
+
+<figure class="research-figure">
+  <img src="{{ site.url }}/assets/research/ocs-vta-tripartite-networks.png" alt="VTA connectivity within the frontoparietal control, default mode, and salience or ventral attention networks">
+  <figcaption>Illustrative VTA connectivity with the strongest and weakest connections in the frontoparietal control, default mode, and salience/ventral attention networks. Labels identify representative circuit nodes and connectivity z-scores.</figcaption>
+</figure>
+
 ## Research themes
 
 * Pediatric OCD and anxiety disorders
 * Self-regulatory control and frontostriatal circuitry
 * Treatment-related brain change
 * Multimodal MRI and behavioral assessment
+* Neuromelanin-sensitive imaging of catecholamine systems
 * Maternal, infant, and mother-child development
 * COMBO and developmental origins of health

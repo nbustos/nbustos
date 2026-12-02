@@ -278,6 +278,27 @@ header .entry-meta {
 			}
 		}
 
+		.research-figure {
+			margin: 2rem 0;
+
+			img {
+				display: block;
+				width: 100%;
+				margin: 0;
+				border: 1px solid $color_mercury;
+				border-radius: 6px;
+			}
+
+			figcaption {
+				margin-top: .75rem;
+				color: lighten($color_tuatara, 18);
+				font-size: .9rem;
+				font-style: italic;
+				line-height: 1.5;
+				text-align: center;
+			}
+		}
+
 		.research-poster__body {
 			padding: 1.5rem;
 		}
