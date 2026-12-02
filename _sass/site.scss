@@ -89,6 +89,19 @@ body {
 		width: 80%;
 	}
 }
+
+.home-page .container {
+	background-color: rgba($white, .78);
+	-webkit-backdrop-filter: blur(6px);
+	backdrop-filter: blur(6px);
+	box-shadow: 0 0 18px 0 rgba($color_shark, .22);
+
+	@media #{$small} {
+		background-color: rgba($white, .86);
+		box-shadow: none;
+	}
+}
+
 .row {
 	margin-top: 15px;
 	text-align: center;
@@ -104,7 +117,9 @@ body {
 	width: 75%;
 	max-width: 850px;
 	margin: 4rem auto;
-	background: $white;
+	background: rgba($white, .78);
+	-webkit-backdrop-filter: blur(6px);
+	backdrop-filter: blur(6px);
 	color: $color_tuatara;
 	padding: 2em;
 	border-radius: 3px;
@@ -113,6 +128,7 @@ body {
 	@media #{$small} {
 		width: 90%;
 		padding: 2em 0;
+		background: rgba($white, .86);
 	    box-shadow: none;
 	}
 }
