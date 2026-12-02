@@ -259,6 +259,55 @@ header .entry-meta {
 		}
 	}
 
+	.research-poster {
+		margin: 2rem 0;
+		overflow: hidden;
+		border: 1px solid darken($color_mercury, 6);
+		border-radius: 6px;
+		background: $white;
+		box-shadow: 0 8px 24px rgba($color_shark, .1);
+
+		.research-poster__preview {
+			display: block;
+			background: darken($white, 3);
+
+			img {
+				display: block;
+				width: 100%;
+				margin: 0;
+			}
+		}
+
+		.research-poster__body {
+			padding: 1.5rem;
+		}
+
+		.about-eyebrow {
+			display: block;
+			color: lighten($color_tuatara, 25);
+			font-size: .75rem;
+			font-weight: 700;
+			letter-spacing: .12em;
+			text-transform: uppercase;
+		}
+
+		h4 {
+			margin: .25rem 0 .75rem;
+			font-size: 1.35rem;
+			line-height: 1.35;
+		}
+
+		.research-poster__authors {
+			margin-bottom: .25rem;
+			font-weight: 700;
+		}
+
+		.research-poster__affiliations {
+			margin-bottom: 1.25rem;
+			color: lighten($color_tuatara, 20);
+		}
+	}
+
 	.about-organization {
 		margin-bottom: 1.25rem;
 		font-size: 1.15rem;

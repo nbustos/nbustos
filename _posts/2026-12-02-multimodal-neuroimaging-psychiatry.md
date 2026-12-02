@@ -17,6 +17,37 @@ The [COVID-19 Mother Baby Outcomes (COMBO) Study](https://www.vagelos.columbia.e
 
 Its imaging research integrates multimodal MRI with measures of olfaction, physiology, caregiving, and bonding. Following mother-child dyads over time helps the team investigate how prenatal exposures and social conditions may shape developmental trajectories and inform future interventions.
 
+### SOBP 2026: Maternal stress and white matter
+
+<div class="research-poster">
+  <a class="research-poster__preview" href="{{ site.url }}/assets/posters/sobp-2026-white-matter-maternal-stress.pdf">
+    <img src="{{ site.url }}/assets/posters/sobp-2026-white-matter-maternal-stress.png" alt="SOBP 2026 poster showing white matter signatures of maternal stress and depression">
+  </a>
+  <div class="research-poster__body">
+    <span class="about-eyebrow">SOBP 2026</span>
+    <h4>White matter signatures of maternal stress and depression: effects on early emerging psychopathology</h4>
+    <p class="research-poster__authors">Nicholas Bustos, Grace Smotrich, Diana More, Jenn Warmingham, Catherine Monk, Dani Dumitriu, and Rachel Marsh</p>
+    <p class="research-poster__affiliations">Columbia University · New York State Psychiatric Institute</p>
+    <a class="btn zoombtn" href="{{ site.url }}/assets/posters/sobp-2026-white-matter-maternal-stress.pdf">View full poster (PDF)</a>
+  </div>
+</div>
+
+#### Background
+
+Maternal stress can affect neuroimmune function and perinatal mental health, with downstream consequences for offspring. This project takes a dyadic approach to examine how maternal stress and depression relate to white matter connectivity in mothers and early indicators of psychopathology in their children.
+
+#### Analyses
+
+MRI data were acquired from 64 mother-infant dyads in a multimodal imaging study. Mothers reported perceived stress using the Perceived Stress Scale (PSS), depressive symptoms using the Patient Health Questionnaire (PHQ-9), and child behavior using the Child Behavior Checklist (CBCL) at 24 months after scanning. Whole-brain correlational tractography used nonparametric Spearman correlations to identify relationships between these measures and fractional anisotropy (FA).
+
+#### Findings
+
+PSS and PHQ-9 scores both showed inverse associations with FA in the inferior longitudinal fasciculus. Inverse associations between PSS and child attentional problems were also observed in the inferior fronto-occipital fasciculus. PSS, PHQ-9, and child attentional problems were inversely associated with FA in the cingulum fronto-parietal tract. All reported effects met FDR &le; .05.
+
+#### Interpretation
+
+These findings suggest that maternal stress and depression may be related to the integrity of long-range white matter pathways linking posterior sensory regions with frontal, parietal, and limbic systems. Lower integrity of the inferior fronto-occipital fasciculus and cingulum was associated with greater attentional problems in offspring. Planned mediation models will test whether white matter microstructure helps explain the relationship between maternal and child mental health.
+
 ## Research themes
 
 * Pediatric OCD and anxiety disorders
